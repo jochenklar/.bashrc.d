@@ -36,3 +36,9 @@ function serve {
     nvm use stable
     npx http-server -p 4000 --cors
 }
+
+cpt() {
+    local template="$1"
+    shift
+    copier copy ~/code/templates/"$template" "$@"
+}

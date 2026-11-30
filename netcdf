@@ -1,6 +1,6 @@
 ncdump() {
     if [[ -t 1 ]] && command -v bat >/dev/null; then
-        command ncdump "$@" | bat -p -l c
+        command ncdump "$@" | bat -P -p -l c
     else
         command ncdump "$@"
     fi
